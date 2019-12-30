@@ -1,0 +1,1 @@
+`INSERT INTO kaomoji(key,value) VALUES ('key','value');`
